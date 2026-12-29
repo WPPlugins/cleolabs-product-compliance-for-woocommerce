@@ -1,0 +1,134 @@
+@font-face { font-family: "Cleolabs Instrument Sans"; src: url("fonts/InstrumentSans-latin.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+.woocommerce_page_cleolabs-product-compliance { background: #f9f8f6; }
+.cleolabs-pc { --blue: #0008cf; --ink: #08093b; --soft: #635c75; --mute: #757083; --line: #e4e3e8; --tint: #f4f4ff; max-width: 860px; margin: 28px auto 60px !important; padding: 0 20px; color: var(--ink); font: 400 14px/1.6 "Cleolabs Instrument Sans", "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+.cleolabs-pc *, .cleolabs-pc *::before { box-sizing: border-box; }
+.cleolabs-pc > h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.cleolabs-pc :is(button, input, textarea, select) { font-family: inherit; }
+.cleolabs-pc :is(h2, h3, h4, p, strong, label, summary) { color: inherit; font-size: inherit; }
+.cleolabs-pc p { margin: 0; }
+.cleolabs-pc a { color: var(--blue); }
+.cleolabs-pc :is(button, a, summary, input, textarea, select):focus-visible { outline: 3px solid #7178ff; outline-offset: 2px; box-shadow: none; }
+
+.cleolabs-pc .cleolabs-pc-eyebrow { color: var(--blue); font-size: 11px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; }
+.cleolabs-pc .cleolabs-pc-lead { margin: 10px 0 30px; max-width: 560px; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.14; letter-spacing: -1.4px; font-weight: 500; }
+.cleolabs-pc .cleolabs-pc-muted { color: var(--mute); font-size: 13px; }
+
+.cleolabs-pc-steps { display: flex; justify-content: space-between; gap: 8px; list-style: none; margin: 0 0 18px; padding: 0; }
+.cleolabs-pc-steps li { display: flex; align-items: center; gap: 8px; margin: 0; color: var(--mute); font-size: 12px; }
+.cleolabs-pc-steps span { display: grid; place-items: center; width: 24px; height: 24px; border: 1px solid #dedce3; border-radius: 50%; background: #fff; font-size: 11px; }
+.cleolabs-pc-steps .is-done span { border-color: #e5e5fd; background: #e5e5fd; color: var(--blue); }
+.cleolabs-pc-steps [aria-current] { color: var(--ink); font-weight: 700; }
+.cleolabs-pc-steps [aria-current] span { border-color: var(--blue); background: var(--blue); color: #fff; }
+
+.cleolabs-pc-panel { margin: 0 0 18px; padding: 32px; border: 1px solid var(--line); border-radius: 18px; background: #fff; box-shadow: 0 5px 24px #08093b08; }
+.cleolabs-pc-heading { margin-bottom: 22px; }
+.cleolabs-pc .cleolabs-pc-heading h2, .cleolabs-pc .cleolabs-pc-title { margin: 0; font-size: 24px; line-height: 1.25; letter-spacing: -.7px; font-weight: 500; overflow-wrap: anywhere; }
+.cleolabs-pc .cleolabs-pc-heading p { margin-top: 6px; color: var(--soft); }
+.cleolabs-pc .cleolabs-pc-panel h3 { margin: 28px 0 12px; font-size: 15px; font-weight: 600; }
+.cleolabs-pc-subject { display: flex; gap: 16px; }
+.cleolabs-pc-thumb { display: grid; place-items: center; flex: none; width: 48px; height: 48px; border-radius: 12px; background: #eeedff; color: var(--blue); font-size: 18px; font-weight: 600; object-fit: cover; }
+
+.cleolabs-pc-panel :is(input[type="text"], input[type="email"], input[type="search"], textarea, select) { width: 100%; max-width: none; min-height: 46px; margin: 0; padding: 11px 14px; border: 1px solid #dcd9e4; border-radius: 9px; background-color: #fff; color: var(--ink); font-size: 14px; line-height: 1.5; }
+.cleolabs-pc-panel select { padding-right: 32px; }
+.cleolabs-pc-panel :is(input, textarea)::placeholder { color: #8f889b; }
+.cleolabs-pc .cleolabs-pc-field { margin-bottom: 16px; }
+.cleolabs-pc .cleolabs-pc-field label { display: block; margin-bottom: 6px; color: var(--soft); font-size: 13px; font-weight: 500; }
+.cleolabs-pc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+.cleolabs-pc-more summary { color: var(--blue); font-weight: 500; cursor: pointer; }
+.cleolabs-pc-more[open] summary { margin-bottom: 16px; }
+
+.cleolabs-pc-products { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; margin-top: 14px; }
+.cleolabs-pc-product, .cleolabs-pc-row { display: flex; align-items: center; gap: 12px; width: 100%; padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: #fff; color: var(--ink); text-align: left; cursor: pointer; transition: border-color .15s, background .15s; }
+.cleolabs-pc-row { justify-content: space-between; margin-bottom: 8px; padding: 14px 16px; }
+.cleolabs-pc-product:hover, .cleolabs-pc-row:hover { border-color: #a8a9eb; background: #f8f7ff; }
+.cleolabs-pc-product > span:last-child, .cleolabs-pc-row > span:first-child { min-width: 0; overflow-wrap: anywhere; }
+.cleolabs-pc-product strong, .cleolabs-pc-row strong { display: block; font-size: 14px; font-weight: 600; line-height: 1.35; }
+.cleolabs-pc-product small, .cleolabs-pc-row small { color: var(--mute); font-size: 12px; }
+.cleolabs-pc-pill { flex: none; padding: 5px 12px; border-radius: 20px; background: #eeedff; color: var(--blue); font-size: 12px; font-weight: 600; }
+.cleolabs-pc-pill.is-partial, .cleolabs-pc-pill.is-draft { background: #f1eee3; color: #6b6049; }
+.cleolabs-pc-pill.is-failed { background: #fdecec; color: #a11b1b; }
+
+.cleolabs-pc-countries { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-bottom: 10px; }
+.cleolabs-pc-scenarios { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.cleolabs-pc-options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 20px; }
+.cleolabs-pc .cleolabs-pc-choice { display: flex; align-items: center; gap: 10px; padding: 14px; border: 1px solid #dfdbe8; border-radius: 12px; background: #fff; font-size: 14px; cursor: pointer; transition: border-color .15s, background .15s; }
+.cleolabs-pc-choice:hover { border-color: #a8a9eb; }
+.cleolabs-pc-choice:has(input:checked) { border-color: var(--blue); background: var(--tint); box-shadow: inset 0 0 0 1px var(--blue); }
+.cleolabs-pc-choice input { flex: none; margin: 0; }
+.cleolabs-pc-countries .cleolabs-pc-choice input { position: absolute; opacity: 0; }
+.cleolabs-pc-countries .cleolabs-pc-choice:focus-within { outline: 3px solid #7178ff; outline-offset: 2px; }
+.cleolabs-pc-flag { font-size: 20px; line-height: 1; }
+.cleolabs-pc-choice strong { display: block; font-weight: 600; }
+.cleolabs-pc-choice small { color: var(--mute); font-size: 12px; }
+.cleolabs-pc .cleolabs-pc-consent { display: flex; align-items: flex-start; gap: 12px; margin-top: 8px; padding: 16px; border: 1px solid #d9d9f2; border-radius: 12px; background: #f7f7ff; color: var(--soft); font-size: 13px; }
+.cleolabs-pc-consent input { flex: none; margin: 3px 0 0; }
+
+.cleolabs-pc .cleolabs-pc-refund { margin-top: 24px; }
+
+.cleolabs-pc-footer { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 26px; padding-top: 20px; border-top: 1px solid #f0eef3; }
+.cleolabs-pc .cleolabs-pc-primary { display: inline-flex; align-items: center; justify-content: center; flex: none; min-height: 46px; padding: 0 24px; border: 0; border-radius: 9px; background: var(--blue); color: #fff; font-size: 14px; font-weight: 600; text-decoration: none; cursor: pointer; }
+.cleolabs-pc .cleolabs-pc-primary:hover { background: #141bf1; color: #fff; }
+.cleolabs-pc .cleolabs-pc-primary:disabled { opacity: .5; cursor: default; }
+.cleolabs-pc-link { padding: 10px 0; border: 0; background: none; color: var(--soft); font-size: 13px; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.cleolabs-pc .cleolabs-pc-loading { display: flex; align-items: center; gap: 10px; margin-top: 16px; color: var(--soft); }
+.cleolabs-pc-spinner { flex: none; width: 18px; height: 18px; border: 2px solid #deddf7; border-top-color: var(--blue); border-radius: 50%; animation: cleolabs-pc-turn .8s linear infinite; }
+.cleolabs-pc-spinner.is-large { width: 38px; height: 38px; border-width: 3px; }
+@keyframes cleolabs-pc-turn { to { transform: rotate(360deg); } }
+.cleolabs-pc-waiting { display: flex; flex-direction: column; align-items: center; gap: 18px; padding: 56px 32px; text-align: center; }
+.cleolabs-pc-waiting .cleolabs-pc-heading { margin: 0; }
+.cleolabs-pc-waiting > p { max-width: 460px; color: var(--soft); }
+.cleolabs-pc .cleolabs-pc-error, .cleolabs-pc .cleolabs-pc-warning { margin-top: 16px; padding: 12px 16px; border-radius: 9px; background: #fdecec; color: #a11b1b; }
+.cleolabs-pc .cleolabs-pc-warning { background: #f1eee3; color: #6b6049; }
+
+.cleolabs-pc .cleolabs-pc-topline { display: flex; justify-content: space-between; color: var(--mute); font-size: 12px; }
+.cleolabs-pc-topline strong { color: var(--blue) !important; }
+.cleolabs-pc-panel progress { appearance: none; display: block; width: 100%; height: 4px; margin: 12px 0 28px; border: 0; border-radius: 4px; background: #e9e6f1; }
+.cleolabs-pc-panel progress::-webkit-progress-bar { border-radius: 4px; background: #e9e6f1; }
+.cleolabs-pc-panel progress::-webkit-progress-value { border-radius: 4px; background: var(--blue); }
+.cleolabs-pc-panel progress::-moz-progress-bar { border-radius: 4px; background: var(--blue); }
+
+.cleolabs-pc .cleolabs-pc-title { margin-top: 8px; font-size: 30px; letter-spacing: -1px; }
+.cleolabs-pc-figures { display: flex; flex-wrap: wrap; gap: 14px 40px; margin-top: 22px; }
+.cleolabs-pc-figures b { display: block; color: var(--blue); font-size: 32px; font-weight: 500; letter-spacing: -1px; line-height: 1.1; }
+.cleolabs-pc-figures span { color: var(--mute); font-size: 13px; }
+.cleolabs-pc .cleolabs-pc-category h3 { margin: 22px 0 10px; }
+.cleolabs-pc-text { margin-bottom: 8px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.cleolabs-pc-text summary { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 16px; list-style: none; cursor: pointer; }
+.cleolabs-pc-text summary::-webkit-details-marker { display: none; }
+.cleolabs-pc-text summary:hover { background: #f8f7ff; }
+.cleolabs-pc-text summary strong { font-weight: 600; overflow-wrap: anywhere; }
+.cleolabs-pc-text summary span { display: flex; align-items: center; gap: 10px; flex: none; color: var(--mute); font-size: 12px; }
+.cleolabs-pc-text summary span::after { content: ""; width: 7px; height: 7px; border: solid var(--mute); border-width: 0 1.5px 1.5px 0; transform: translateY(-2px) rotate(45deg); }
+.cleolabs-pc-text[open] summary span::after { transform: translateY(2px) rotate(225deg); }
+.cleolabs-pc-obligation { padding: 16px; border-top: 1px solid #f0eef3; background: #fbfafc; }
+.cleolabs-pc .cleolabs-pc-obligation h4 { margin: 0 0 4px; font-size: 14px; font-weight: 600; }
+.cleolabs-pc-obligation p { color: var(--soft); }
+.cleolabs-pc-obligation dl { display: grid; grid-template-columns: 64px 1fr; gap: 4px 12px; margin: 10px 0 0; font-size: 13px; }
+.cleolabs-pc-obligation dt { color: var(--mute); font-weight: 400; }
+.cleolabs-pc-obligation dd { margin: 0; overflow-wrap: anywhere; }
+.cleolabs-pc-documents { display: grid; gap: 8px; margin-bottom: 14px; }
+.cleolabs-pc-documents label { display: flex; align-items: flex-start; gap: 12px; padding: 13px 16px; border: 1px solid var(--line); border-radius: 10px; cursor: pointer; }
+.cleolabs-pc-documents label:hover { border-color: #a8a9eb; }
+.cleolabs-pc-documents label:has(input:checked) { border-color: #bfe0cc; background: #eaf5ee; }
+.cleolabs-pc-documents input { flex: none; margin: 3px 0 0; }
+.cleolabs-pc-cta { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-bottom: 18px; padding: 24px 32px; border: 1px solid #d9d8fb; border-radius: 18px; background: #f1f0ff; }
+.cleolabs-pc .cleolabs-pc-cta h2 { margin: 0 0 4px; font-size: 18px; font-weight: 600; }
+.cleolabs-pc-cta p { color: var(--soft); }
+
+.cleolabs-pc .cleolabs-pc-offer { margin: -10px 0 18px; color: var(--soft); }
+.cleolabs-pc-price b { display: block; color: var(--blue); font-size: 40px; font-weight: 500; letter-spacing: -1.4px; line-height: 1.1; }
+.cleolabs-pc-price span { color: var(--mute); font-size: 13px; }
+.cleolabs-pc-promises { display: grid; gap: 10px; margin: 22px 0 0; padding: 0; list-style: none; color: var(--soft); }
+.cleolabs-pc-promises li { display: flex; gap: 10px; margin: 0; }
+.cleolabs-pc-promises li::before { content: "✓"; color: var(--blue); font-weight: 700; }
+
+@media (max-width: 700px) {
+	.cleolabs-pc { margin-top: 16px !important; padding: 0 10px 0 0; }
+	.cleolabs-pc-panel, .cleolabs-pc-cta { padding: 22px 18px; }
+	.cleolabs-pc-grid, .cleolabs-pc-scenarios, .cleolabs-pc-options { grid-template-columns: 1fr; }
+	.cleolabs-pc-countries { grid-template-columns: 1fr 1fr; }
+	.cleolabs-pc-steps li { font-size: 0; gap: 0; }
+	.cleolabs-pc-steps [aria-current] { gap: 8px; font-size: 12px; }
+	.cleolabs-pc-cta { flex-direction: column; align-items: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) { .cleolabs-pc-spinner { animation-duration: 3s; } }
